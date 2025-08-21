@@ -67,8 +67,6 @@ function SignIN() {
         var users = JSON.parse(value); 
         for (var i = 0; i < users.length; i++) {
             if (users[i].email === input4.value && users[i].pass === input5.value) {
-            
-        
                 location.href = 'index2.html'; 
             } else{
                 alert('something is wrong')
